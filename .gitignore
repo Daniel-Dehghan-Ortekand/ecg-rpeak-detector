@@ -1,0 +1,4 @@
+build/
+*.csv
+*.o
+*.exe
